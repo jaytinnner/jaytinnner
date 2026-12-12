@@ -1,6 +1,6 @@
 # Hi, I'm Justina 👋
 
-I'm an IT Support Professional based in New York City with
+I'm an IT Professional based in New York City with
 experience in technical support, device management,
 troubleshooting and employee technology support.
 
