@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Justina 👋
 
-<!--
-**jaytinnner/jaytinnner** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an IT Support Professional based in New York City with
+experience in technical support, device management,
+troubleshooting and employee technology support.
 
-Here are some ideas to get you started:
+## Technical Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- macOS, iOS and Windows
+- Jamf Pro and Apple Business Manager
+- DNS, DHCP, TCP/IP and VPN
+- Hardware and software troubleshooting
+- IT service management
+- Technical documentation and training
+
+## Currently Developing
+
+- Endpoint administration
+- Identity and access management
+- Bash and PowerShell scripting
+- IT infrastructure and automation
+
+## Education
+
+- Bachelor of Science in Information Technology (In Progress)
+- Associate of Applied Science
+
+## Portfolio
+
+This profile showcases my academic projects, independent
+IT labs and technical documentation.
+
+## Connect With Me
+
+- Based in New York City
+- Open to corporate IT and endpoint support opportunities
